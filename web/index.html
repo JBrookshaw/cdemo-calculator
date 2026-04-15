@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculator UI</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="app">
+    <section class="calculator" aria-label="Calculator">
+      <header class="display">
+        <p class="label">Expression</p>
+        <p id="expression" class="expression" aria-live="polite"></p>
+        <p class="label">Result</p>
+        <p id="result" class="result" aria-live="polite">0</p>
+        <p id="error" class="error" aria-live="assertive"></p>
+      </header>
+
+      <section class="keys" aria-label="Calculator keys">
+        <button type="button" class="key key-action" data-action="clear">C</button>
+        <button type="button" class="key key-action" data-action="backspace">⌫</button>
+        <button type="button" class="key key-value" data-value="(">(</button>
+        <button type="button" class="key key-value" data-value=")">)</button>
+
+        <button type="button" class="key key-value" data-value="7">7</button>
+        <button type="button" class="key key-value" data-value="8">8</button>
+        <button type="button" class="key key-value" data-value="9">9</button>
+        <button type="button" class="key key-op key-value" data-value="/">÷</button>
+
+        <button type="button" class="key key-value" data-value="4">4</button>
+        <button type="button" class="key key-value" data-value="5">5</button>
+        <button type="button" class="key key-value" data-value="6">6</button>
+        <button type="button" class="key key-op key-value" data-value="*">×</button>
+
+        <button type="button" class="key key-value" data-value="1">1</button>
+        <button type="button" class="key key-value" data-value="2">2</button>
+        <button type="button" class="key key-value" data-value="3">3</button>
+        <button type="button" class="key key-op key-value" data-value="-">−</button>
+
+        <button type="button" class="key key-value span-2" data-value="0">0</button>
+        <button type="button" class="key key-value" data-value=".">.</button>
+        <button type="button" class="key key-op key-value" data-value="+">+</button>
+
+        <button type="button" class="key key-equal span-4" data-action="evaluate">=</button>
+      </section>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
